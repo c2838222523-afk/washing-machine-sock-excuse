@@ -1,6 +1,6 @@
 import os
 
-LINE = "Yes, I ate your left argyle on the 40-degree cotton cycle and it's in my filter now; years of pocket coins and shredded tissues, so I took wages in knitwear."
+LINE = "I ate nothing. Somewhere in Universe 323, a man is staring at three socks and blaming his machine."
 
 
 def main():
