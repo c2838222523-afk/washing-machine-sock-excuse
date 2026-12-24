@@ -1,3 +1,4 @@
+"""Washing machine sock excuse: Universe 323 has the extra sock."""
 import os
 
 LINE = "I ate nothing. Somewhere in Universe 323, a man is staring at three socks and blaming his machine."
