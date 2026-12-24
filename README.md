@@ -12,7 +12,7 @@ One funny line: a washing machine's first-person excuse for eating one sock, bui
 python3 main.py
 ```
 
-Writes the single line (157 characters) to `/output/entry.txt` and prints it.
+Writes the single line (98 characters) to `/output/entry.txt` and prints it.
 
 ---
 
